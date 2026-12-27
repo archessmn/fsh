@@ -34,7 +34,7 @@
           pkgs.pkg-config
           pkgs.openssl
         ]
-        ++ lib.optionals pkgs.stdenv.isDarwin [
+        ++ lib.optionals pkgs.stdenv.hostPlatform.isDarwin [
           # Additional darwin specific inputs can be set here
           pkgs.zlib
           pkgs.libiconv
